@@ -1,0 +1,57 @@
+name: 리팩터링
+description: 동작을 유지하면서 구조·가독성·품질을 개선하는 작업 이슈를 작성합니다.
+title: "[refactor] 영역: 개선 요약"
+labels: ["refactor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        브랜치 형식: `refactor/작업영역/#이슈번호`
+  - type: dropdown
+    id: area
+    attributes:
+      label: 작업 영역
+      options:
+        - web
+        - server
+        - common
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 개선 배경
+      description: 현재 구조의 문제와 개선이 필요한 이유를 작성해 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 목표
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      value: |
+        - Backend:
+        - Frontend:
+        - 공통/API:
+    validations:
+      required: true
+  - type: textarea
+    id: excluded
+    attributes:
+      label: 제외 범위
+  - type: textarea
+    id: verification
+    attributes:
+      label: 검증 방법
+      value: |
+        - [ ] 기존 동작 유지 확인
+        - [ ] 자동 테스트
+        - [ ] 수동 확인
+    validations:
+      required: true
